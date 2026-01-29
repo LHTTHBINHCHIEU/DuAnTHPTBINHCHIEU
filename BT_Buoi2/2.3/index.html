@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakery Shop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Bakery</div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="icons">
+        <i class="fas fa-search"></i>
+        <i class="fas fa-shopping-cart"></i>
+        <i class="fas fa-user"></i>
+      </div>
+    </header>
+
+    <section class="slider-container">
+      <button class="nav-btn prev-btn" onclick="prevSlide()">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+
+      <div class="slide-content">
+        <div class="text-content">
+          <p class="sub-title">Order Cakes Online</p>
+          <h1 class="main-title">Upto 80% Off</h1>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+
+        <div class="image-content">
+          <img
+            id="slide-img"
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            alt="Cake"
+          />
+        </div>
+      </div>
+
+      <button class="nav-btn next-btn" onclick="nextSlide()">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

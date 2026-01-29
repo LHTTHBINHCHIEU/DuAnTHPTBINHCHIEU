@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #cf7690; /* Màu hồng */
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white; /* Chữ trắng mờ */
+  font-size: 16px;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  opacity: 1;
+  font-weight: bold;
+}
+
+.icons i {
+  font-size: 18px;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* --- PHẦN SLIDER --- */
+.slider-container {
+  display: flex;
+  justify-content: space-between; /* Đẩy 2 nút tên ra 2 bên */
+  align-items: center;
+  padding: 50px;
+  height: 80vh; /* Chiều cao chiếm 80% màn hình */
+  background-color: #fff;
+  position: relative;
+}
+
+.slide-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+}
+
+/* Phần chữ bên trái */
+.text-content {
+  flex: 1;
+  padding-left: 50px;
+}
+
+.sub-title {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.main-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+.buy-btn {
+  background-color: #cf7690;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Tạo bóng đổ nhẹ */
+  transition: background 0.3s;
+}
+
+.buy-btn:hover {
+  background-color: #b05c75;
+}
+
+/* Phần ảnh bên phải */
+.image-content {
+  flex: 1;
+  text-align: center;
+}
+
+.image-content img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 50%; /* Bo tròn nhẹ nếu muốn */
+  object-fit: cover;
+}
+
+/* Nút điều hướng (Mũi tên trái phải) */
+.nav-btn {
+  background-color: #cf7690; /* Nền hồng vuông */
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 18px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+  /* Định vị để căn chỉnh đẹp */
+}
+
+.nav-btn:hover {
+  background-color: #b05c75;
+}
